@@ -1,4 +1,4 @@
-Welcome to the Projeto_Paradigma_Logico wiki!
+Welcome to the Projeto_Paradigma_Logico wiki!(bem vindo a wiki do repositório)
 
 **primeiro programa**: jogo do summoner wars, brincar com é possível ^^
 conceito inicial: pegar o programa antigo e atualizar ele
